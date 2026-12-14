@@ -1,15 +1,12 @@
-import { useSelector, useDispatch } from "react-redux";
+import { useSelector } from "react-redux";
 import { useNavigate } from "react-router-dom";
-import { logOut } from "../redux/slices/authSlice";
 
 function Profile() {
     const user = useSelector((state) => state.auth.user);
-    const dispatch = useDispatch();
     const navigate = useNavigate();
 
     function handleLogout() {
-        dispatch(logOut());
-        navigate("/login");
+        navigate("/logout-confirm");
     }
 
     return (
@@ -98,7 +95,7 @@ function Profile() {
                     <div className="mt-6 flex justify-stretch border-t border-stone-200 pt-5 sm:mt-7 sm:justify-end">
                         <button
                             onClick={handleLogout}
-                            className="min-h-11 w-full rounded-md border border-stone-300 px-5 py-2.5 text-sm font-semibold text-stone-700 transition hover:border-accent hover:bg-amber-50 hover:text-brand sm:w-auto"
+                            className="min-h-11 w-full rounded-md border border-red-200 bg-red-50 px-5 py-2.5 text-sm font-semibold text-red-700 transition hover:border-red-300 hover:bg-red-100 hover:text-red-800 sm:w-auto"
                         >
                             Logout
                         </button>
@@ -112,3 +109,4 @@ function Profile() {
 }
 
 export default Profile;
+

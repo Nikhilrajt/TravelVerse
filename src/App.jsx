@@ -12,6 +12,7 @@ import ShopLayout from "./layouts/ShopLayout";
 import ProtectedRoute from "./components/ProtectedRoute";
 import ProductDetails from "./pages/ProductDetails";
 import Profile from "./pages/Profile";
+import LogoutConfirmation from "./pages/LogoutConfirmation";
 import Checkout from "./pages/checkOut";
 import { loadCart } from "./redux/slices/cartSlice";
 import { loadWishlist } from "./redux/slices/wishlistSlice";
@@ -87,6 +88,7 @@ function App() {
                         <Route path="/checkout" element={<Checkout />} />
                         <Route path="/orders" element={<Orders />} />
                         <Route path="/profile" element={<Profile />} />
+                        <Route path="/logout-confirm" element={<LogoutConfirmation />} />
                     </Route>
                 </Route>
                 <Route

@@ -540,7 +540,7 @@
       "price": 7499,
       "category": "Luggage & Bags",
       "image": "/images/products/2026inchvoyageurset_620x.webp",
-      "stock": 9,
+      "stock": 0,
       "sizes": [
         "24-inch",
         "28-inch"
@@ -2473,14 +2473,32 @@
           "productId": "1",
           "name": "AeroLite Cabin Suitcase",
           "price": 4999,
+          "quantity": 2,
+          "size": "",
+          "color": "Black",
+          "image": "/images/products/M-LITE-324-Main_e1253fcc-b4d3-480b-9015-c38ed35290e3.webp"
+        },
+        {
+          "productId": "14",
+          "name": "Travel Toiletry Organizer",
+          "price": 799,
           "quantity": 1,
           "size": "",
-          "color": "Silver",
-          "image": "/images/products/M-LITE-324-Main_e1253fcc-b4d3-480b-9015-c38ed35290e3.webp"
+          "color": "Black",
+          "image": "/images/products/toiletry-organizer.jpg"
+        },
+        {
+          "productId": "16",
+          "name": "PowerGo 20,000mAh Power Bank",
+          "price": 1999,
+          "quantity": 1,
+          "size": "",
+          "color": "Black",
+          "image": "/images/products/power-bank.jpg"
         }
       ],
-      "subtotal": 13000,
-      "total": 13000
+      "subtotal": 12796,
+      "total": 12796
     },
     {
       "id": "tR4bN7kY2sF",
@@ -2530,13 +2548,22 @@
           "name": "Nomad Laptop Backpack",
           "price": 2799,
           "quantity": 2,
-          "size": "",
+          "size": "20L",
           "color": "Black",
           "image": "/images/products/laptop-backpack.jpg"
+        },
+        {
+          "productId": "1",
+          "name": "AeroLite Cabin Suitcase",
+          "price": 4999,
+          "quantity": 1,
+          "size": "",
+          "color": "Black",
+          "image": "/images/products/M-LITE-324-Main_e1253fcc-b4d3-480b-9015-c38ed35290e3.webp"
         }
       ],
-      "subtotal": 10500,
-      "total": 10500
+      "subtotal": 10597,
+      "total": 10597
     },
     {
       "id": "bH5qM9xD2tJ",
@@ -2586,13 +2613,22 @@
           "name": "TrailPack Travel Backpack",
           "price": 2499,
           "quantity": 1,
-          "size": "30L",
-          "color": "Navy Blue",
+          "size": "20L",
+          "color": "Black",
           "image": "/images/products/OIP (2).webp"
+        },
+        {
+          "productId": "5",
+          "name": "UrbanCross Sling Bag",
+          "price": 999,
+          "quantity": 1,
+          "size": "",
+          "color": "Black",
+          "image": "/images/products/sling-bag.jpg"
         }
       ],
-      "subtotal": 3500,
-      "total": 3500
+      "subtotal": 3498,
+      "total": 3498
     },
     {
       "id": "cL4nR8wT5jV",
