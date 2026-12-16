@@ -1,10 +1,8 @@
 import AdminSidebar from "../components/AdminSidebar";
 import AdminHeader from "../components/AdminHeader";
-import { useSelector, useDispatch } from "react-redux";
+import { useSelector } from "react-redux";
 import { Outlet, useNavigate, useLocation } from "react-router-dom";
-import { adminLogout } from "../adminRedux/slices/adminAuthSlice";
 function AdminLayout() {
-    const dispatch = useDispatch();
     const navigate = useNavigate();
     const location = useLocation();
 
@@ -18,8 +16,7 @@ function AdminLayout() {
     };
 
     function handleLogout() {
-        dispatch(adminLogout());
-        navigate("/admin/login");
+        navigate("/admin/logout-confirm", { state: { from: location.pathname } });
     }
 
     return (

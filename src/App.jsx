@@ -23,6 +23,7 @@ import AdminLayout from "./admin/layouts/AdminLayout";
 import AdminProducts from "./admin/pages/AdminProducts";
 import AdminUsers from "./admin/pages/AdminUsers";
 import AdminOrders from "./admin/pages/AdminOrders";
+import AdminLogoutConfirmation from "./admin/pages/AdminLogoutConfirmation";
 import { useSelector, useDispatch } from "react-redux";
 import { logOut } from "./redux/slices/authSlice";
 import { fetchUserById } from "./services/authService";
@@ -72,6 +73,7 @@ function App() {
                 <Route path="/login" element={<Login />} />
                 <Route path="/admin/login" element={<AdminLogin />} />
                 <Route element={<AdminProtectedRoute />}>
+                    <Route path="/admin/logout-confirm" element={<AdminLogoutConfirmation />} />
                     <Route element={<AdminLayout />}>
                         <Route path="/admin/dashboard" element={<AdminDashboard />} />
                         <Route path="/admin/products" element={<AdminProducts />} />
